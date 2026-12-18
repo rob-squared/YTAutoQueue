@@ -1,0 +1,19 @@
+# macOS / Swift
+.DS_Store
+.build/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+
+# Windows / .NET
+bin/
+obj/
+publish/
+*.user
+.vs/
+
+# Never commit OAuth credentials or tokens
+client_secret*.json
+*.token
